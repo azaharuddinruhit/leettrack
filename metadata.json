@@ -1,0 +1,5 @@
+{
+  "name": "LeetTrack",
+  "description": "A dashboard to track your LeetCode problem solving progress.",
+  "requestFramePermissions": []
+}
